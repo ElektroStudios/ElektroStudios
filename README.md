@@ -69,16 +69,28 @@ My approach to software development emphasizes deterministic behavior, defensive
 <a href="https://github.com/ElektroStudios/Ollamantis-SDK-for-Ollama"><img src="https://img.shields.io/github/stars/ElektroStudios/Ollamantis-SDK-for-Ollama?style=flat-square&amp;color=4169a8" alt="Stars"></a>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/SharpShell-Easy-Log">SharpShell Easy Log</a></h3>
-<p>Simplified file logging for SharpShell-based .NET Shell extensions.</p>
-<a href="https://github.com/ElektroStudios/SharpShell-Easy-Log"><img src="https://img.shields.io/github/stars/ElektroStudios/SharpShell-Easy-Log?style=flat-square&amp;color=4169a8" alt="Stars"></a>
+<h3><a href="https://github.com/ElektroStudios/RARLab-RAR-Wrapper-Library-for-NET">RARLab RAR Wrapper Library for .NET</a></h3>
+<p>A .NET wrapper for RARLab’s command-line tool (rar.exe) to create, extract, list, test and manage RAR archives programmatically.</p>
+<a href="https://github.com/ElektroStudios/RARLab-RAR-Wrapper-Library-for-NET"><img src="https://img.shields.io/github/stars/ElektroStudios/RARLab-RAR-Wrapper-Library-for-NET?style=flat-square&amp;color=4169a8" alt="Stars"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/RARLab-RAR-Wrapper-Library-for-NET">RARLab RAR Wrapper Library for .NET</a></h3>
-<p>A .NET wrapper for RARLab’s command-line tool (rar.exe) to create, extract, list, test and manage RAR archives programmatically.</p>
-<a href="https://github.com/ElektroStudios/RARLab-RAR-Wrapper-Library-for-NET"><img src="https://img.shields.io/github/stars/ElektroStudios/RARLab-RAR-Wrapper-Library-for-NET?style=flat-square&amp;color=4169a8" alt="Stars"></a>
+<h3><a href="https://github.com/ElektroStudios/CS-VB-Public-Members-Summary-Generator">CS-VB Public Members Summary Generator</a></h3>
+<p>A .NET command-line tool distributed via NuGet that generates and embeds public API summaries in C# and VB.NET source files.</p>
+<a href="https://github.com/ElektroStudios/CS-VB-Public-Members-Summary-Generator"><img src="https://img.shields.io/github/stars/ElektroStudios/CS-VB-Public-Members-Summary-Generator?style=flat-square&amp;color=4169a8" alt="Stars"></a> &nbsp; <a href="https://www.nuget.org/packages/CS-VB_Public_Members_Summary_Generator">NuGet</a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ElektroStudios/CS-VB-Line-Endings-Normalizer">CS-VB Line Endings Normalizer</a></h3>
+<p>A .NET command-line tool distributed via NuGet that normalizes CRLF, LF and CR line endings in C# and VB.NET source files.</p>
+<a href="https://github.com/ElektroStudios/CS-VB-Line-Endings-Normalizer"><img src="https://img.shields.io/github/stars/ElektroStudios/CS-VB-Line-Endings-Normalizer?style=flat-square&amp;color=4169a8" alt="Stars"></a> &nbsp; <a href="https://www.nuget.org/packages/CS-VB_Line_Endings_Normalizer">NuGet</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ElektroStudios/S.M.A.R.T.-API-for-.NET-developers-SMART-drive-info">S.M.A.R.T. API for .NET</a></h3>
+<p>A VB.NET class library for retrieving drive health and S.M.A.R.T. diagnostic data through WMI.</p>
+<a href="https://github.com/ElektroStudios/S.M.A.R.T.-API-for-.NET-developers-SMART-drive-info"><img src="https://img.shields.io/github/stars/ElektroStudios/S.M.A.R.T.-API-for-.NET-developers-SMART-drive-info?style=flat-square&amp;color=4169a8" alt="Stars"></a>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/ElektroStudios/Hardware-Stress-API-for-.NET-developers">Hardware Stress API for .NET</a></h3>
@@ -87,6 +99,12 @@ My approach to software development emphasizes deterministic behavior, defensive
 </td>
 </tr>
 </table>
+
+<div align="center">
+
+[**And more! Browse all repositories →**](https://github.com/ElektroStudios?tab=repositories)
+
+</div>
 
 ### Desktop applications
 
@@ -139,11 +157,23 @@ My approach to software development emphasizes deterministic behavior, defensive
 <a href="https://github.com/ElektroStudios/Dummy-Drive-Mirror-Maker"><img src="https://img.shields.io/github/stars/ElektroStudios/Dummy-Drive-Mirror-Maker?style=flat-square&amp;color=4169a8" alt="Stars"></a>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ElektroStudios/Image-Aspect-Ratio-Grouper">Image Aspect Ratio Grouper</a></h3>
+<p>Groups images by target aspect ratio and optimal crop height, preparing image collections for batch cropping.</p>
+<a href="https://github.com/ElektroStudios/Image-Aspect-Ratio-Grouper"><img src="https://img.shields.io/github/stars/ElektroStudios/Image-Aspect-Ratio-Grouper?style=flat-square&amp;color=4169a8" alt="Stars"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ElektroStudios/Image-Lightness-Grouper">Image Lightness Grouper</a></h3>
+<p>Groups images into configurable lightness ranges using the perceptually accurate CIE L* color space.</p>
+<a href="https://github.com/ElektroStudios/Image-Lightness-Grouper"><img src="https://img.shields.io/github/stars/ElektroStudios/Image-Lightness-Grouper?style=flat-square&amp;color=4169a8" alt="Stars"></a>
+</td>
+</tr>
 </table>
 
 <div align="center">
 
-[**Browse all repositories →**](https://github.com/ElektroStudios?tab=repositories)
+[**And more! Browse all repositories →**](https://github.com/ElektroStudios?tab=repositories)
 
 </div>
 
