@@ -234,3 +234,12 @@ If you find any of my projects useful, consider starring the repository, reporti
 <div align="center">
   <b>Your support means the world to me! Thank you for considering it! 🤗💗</b>
 </div>
+
+## Credits
+
+Thanks to the authors and contributors of the open-source projects that provide the visual elements and statistics for this profile:
+
+- [Capsule Render](https://github.com/kyechan99/capsule-render) by kyechan99 — profile header.
+- [Shields.io](https://shields.io/) — badges.
+- [Skill Icons](https://github.com/tandpfun/skill-icons) by tandpfun — technology icons.
+- [GitHub Profile Summary Cards](https://github.com/vn7n24fzkq/github-profile-summary-cards) by vn7n24fzkq — profile statistics and contribution history.
