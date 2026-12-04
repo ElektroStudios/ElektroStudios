@@ -181,15 +181,30 @@ My approach to software development emphasizes deterministic behavior, defensive
 
 <div align="center">
 
-<a href="https://github.com/ElektroStudios?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FElektroStudios&amp;query=%24.public_repos&amp;label=Public%20repositories&amp;style=for-the-badge&amp;color=4169a8&amp;logo=github" alt="Public repositories"></a>
-<a href="https://github.com/ElektroStudios?tab=repositories"><img src="https://img.shields.io/github/stars/ElektroStudios?style=for-the-badge&amp;label=Total%20stars&amp;color=4169a8" alt="Total GitHub stars"></a>
-<a href="https://github.com/ElektroStudios?tab=followers"><img src="https://img.shields.io/github/followers/ElektroStudios?style=for-the-badge&amp;label=Followers&amp;color=4169a8" alt="GitHub followers"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ElektroStudios&amp;theme=github_dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ElektroStudios&amp;theme=github">
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ElektroStudios&amp;theme=github" alt="GitHub contribution history">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ElektroStudios&amp;theme=github_dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ElektroStudios&amp;theme=github">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ElektroStudios&amp;theme=github" alt="GitHub activity statistics">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ElektroStudios&amp;theme=github_dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ElektroStudios&amp;theme=github">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ElektroStudios&amp;theme=github" alt="Top languages by repository">
+</picture>
 
 </div>
 
 <!-- PROFILE-STATS:START -->
 <!-- Optional GitHub Actions workflow inserts repository and language statistics here. -->
 <!-- PROFILE-STATS:END -->
+
+<p align="center"><sub>Language statistics reflect repository composition, not programming proficiency.</sub></p>
 
 <div align="center">
 
