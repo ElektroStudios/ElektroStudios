@@ -2,206 +2,140 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;height=160&amp;color=0:172554,50:312e81,100:164e63&amp;text=ElektroStudios&amp;fontSize=48&amp;fontColor=ffffff&amp;fontAlignY=43&amp;desc=.NET%20%7C%20Windows%20Desktop%20Development&amp;descSize=17&amp;descAlignY=72" alt="ElektroStudios — .NET and Windows Desktop Development">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&height=170&color=0:172554,50:312e81,100:164e63&text=ElektroStudios&fontSize=48&fontColor=ffffff&fontAlignY=43&desc=.NET%20%7C%20Windows%20Desktop%20Development&descSize=17&descAlignY=72" alt="ElektroStudios — .NET and Windows Desktop Development">
 
 **Desktop applications · Developer tools · Reusable libraries · Open-source software**
 
-<a href="https://github.com/ElektroStudios?tab=repositories"><img src="https://img.shields.io/badge/Explore%20repositories-24292f?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore repositories"></a>
-<a href="https://github.com/sponsors/ElektroStudios"><img src="https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&amp;logo=githubsponsors&amp;logoColor=white" alt="Sponsor ElektroStudios"></a>
-<br>
-<a href="https://github.com/ElektroStudios?tab=followers"><img src="https://img.shields.io/github/followers/ElektroStudios?style=flat-square&amp;label=Followers&amp;color=4169a8" alt="GitHub followers"></a>
-<a href="https://github.com/ElektroStudios?tab=repositories"><img src="https://img.shields.io/github/stars/ElektroStudios?style=flat-square&amp;label=Stars&amp;color=4169a8" alt="GitHub stars"></a>
+<a href="https://github.com/ElektroStudios?tab=repositories"><img src="https://img.shields.io/badge/Explore%20repositories-24292f?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"></a>
+<a href="https://github.com/sponsors/ElektroStudios"><img src="https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor ElektroStudios"></a>
+<a href="https://github.com/ElektroStudios?tab=followers"><img src="https://img.shields.io/github/followers/ElektroStudios?style=for-the-badge&label=Followers&color=4169a8&logo=github&logoColor=white" alt="GitHub followers"></a>
+
+<sub>
+<a href="#-about-me">About</a> ·
+<a href="#-flagship-projects">Flagship</a> ·
+<a href="#-desktop-applications">Applications</a> ·
+<a href="#-libraries--developer-tools">Libraries</a> ·
+<a href="#-tech-stack">Stack</a> ·
+<a href="#-github-statistics">Stats</a> ·
+<a href="#-support-my-work">Support</a>
+</sub>
 
 </div>
 
-## About me
+## 👋 About me
 
-I'm an independent software developer focused on the .NET ecosystem and Windows desktop development, with a particular interest in Visual Basic .NET.
+I'm an independent software developer focused on the **.NET ecosystem** and **Windows desktop development**, with a particular passion for **Visual Basic .NET**.
 
-I develop desktop applications, reusable class libraries, Visual Studio extensions and command-line utilities. Many of my projects originate from practical problems I encounter in my own workflow, from file management and automation to multimedia processing and software development.
+I build desktop applications, reusable class libraries, Visual Studio extensions and command-line utilities. Most of my projects start as a practical problem in my own workflow — file management, automation, multimedia processing, software development — and end up as open-source tools anyone can use.
 
-My approach to software development emphasizes deterministic behavior, defensive programming, maintainability, performance and automated testing.
+### What I care about
 
-## Technologies & tools
+| | Principle | In practice |
+| :---: | :--- | :--- |
+| 🎯 | **Deterministic behavior** | Same input, same output. No surprises. |
+| 🛡️ | **Defensive programming** | Validate early, fail loudly, never trust the environment. |
+| 🧩 | **Maintainability** | Readable code, consistent conventions, documented public APIs. |
+| ✅ | **Automated testing** | Unit tests and CI on every change (xUnit, MSTest, GitHub Actions, AppVeyor). |
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/Visual%20Basic%20.NET-512BD4?style=for-the-badge&amp;logo=visualbasic&amp;logoColor=white" alt="Visual Basic .NET">
-<img src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" alt="C sharp">
-<img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" alt=".NET">
-<img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge" alt="Windows">
-<img src="https://img.shields.io/badge/PowerShell-2671BE?style=for-the-badge" alt="PowerShell">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
-<br><br>
-<img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github,githubactions&amp;theme=dark" alt="Visual Studio, Visual Studio Code, Git, GitHub, GitHub Actions">
-
-</div>
-
-| Area | Technologies |
-| :--- | :--- |
-| **Languages** | Visual Basic .NET, C#, PowerShell, Python |
-| **Frameworks** | .NET Framework 4.8 / 4.8.1, modern .NET, .NET 10 |
-| **Desktop development** | Windows Forms, WPF, Win32 API, COM interop |
-| **Developer tooling** | Visual Studio, Roslyn, Git, GitHub |
-| **Testing & code quality** | xUnit, GitHub Actions, AppVeyor, SonarQube Cloud |
-
-## Featured projects
-
-### Desktop applications
+## ⭐ Flagship projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/Audio-Similarity-Grouper">Audio Similarity Grouper</a></h3>
-<p>Organizes audio collections by acoustic similarity using a neural network, rather than relying on metadata tags.</p>
-<a href="https://github.com/ElektroStudios/Audio-Similarity-Grouper"><img src="https://img.shields.io/github/stars/ElektroStudios/Audio-Similarity-Grouper?style=flat-square&amp;color=4169a8" alt="Stars"></a>
+<h3><a href="https://github.com/ElektroStudios/DevCase.github.io">📚 DevCase Class Library</a></h3>
+<p>A general-purpose .NET class library for rapid application development, with reusable components and utilities for C# and VB.NET developers.</p>
+<p><a href="https://elektrostudios.github.io/DevCase.github.io/">API documentation</a> · <a href="https://github.com/ElektroStudios/DevCase.github.io">Repository</a></p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/Dummy-Drive-Mirror-Maker">Dummy Drive Mirror Maker</a></h3>
-<p>Replicates directory structures and filenames using zero-byte dummy files.</p>
-<a href="https://github.com/ElektroStudios/Dummy-Drive-Mirror-Maker"><img src="https://img.shields.io/github/stars/ElektroStudios/Dummy-Drive-Mirror-Maker?style=flat-square&amp;color=4169a8" alt="Stars"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/Easy-Link-File-Viewer">Easy Link File Viewer</a></h3>
-<p>A Windows application for inspecting, editing and creating shortcut files (.lnk).</p>
-<a href="https://github.com/ElektroStudios/Easy-Link-File-Viewer"><img src="https://img.shields.io/github/stars/ElektroStudios/Easy-Link-File-Viewer?style=flat-square&amp;color=4169a8" alt="Stars"></a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/Fast-Image-Viewer">Fast Image Viewer</a></h3>
-<p>A minimalist image viewer written in VB.NET, with background caching for responsive image navigation.</p>
-<a href="https://github.com/ElektroStudios/Fast-Image-Viewer"><img src="https://img.shields.io/github/stars/ElektroStudios/Fast-Image-Viewer?style=flat-square&amp;color=4169a8" alt="Stars"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/File2Startup">File2Startup</a></h3>
-<p>A Windows desktop application for easily adding executable files to run at system startup.</p>
-<a href="https://github.com/ElektroStudios/File2Startup"><img src="https://img.shields.io/github/stars/ElektroStudios/File2Startup?style=flat-square&amp;color=4169a8" alt="Stars"></a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/HostsMan-HOSTS-client-for-Windows">HostsMan HOSTS Client</a></h3>
-<p>A Windows desktop application for managing the system HOSTS file.</p>
-<a href="https://github.com/ElektroStudios/HostsMan-HOSTS-client-for-Windows"><img src="https://img.shields.io/github/stars/ElektroStudios/HostsMan-HOSTS-client-for-Windows?style=flat-square&amp;color=4169a8" alt="Stars"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/Image-Aspect-Ratio-Grouper">Image Aspect Ratio Grouper</a></h3>
-<p>Groups images by target aspect ratio and optimal crop height, preparing image collections for batch cropping.</p>
-<a href="https://github.com/ElektroStudios/Image-Aspect-Ratio-Grouper"><img src="https://img.shields.io/github/stars/ElektroStudios/Image-Aspect-Ratio-Grouper?style=flat-square&amp;color=4169a8" alt="Stars"></a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/Image-Lightness-Grouper">Image Lightness Grouper</a></h3>
-<p>Groups images into configurable lightness ranges using the perceptually accurate CIE L* color space.</p>
-<a href="https://github.com/ElektroStudios/Image-Lightness-Grouper"><img src="https://img.shields.io/github/stars/ElektroStudios/Image-Lightness-Grouper?style=flat-square&amp;color=4169a8" alt="Stars"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/Mouse-Point-Viewer">Mouse Point Viewer</a></h3>
-<p>Displays mouse coordinates relative to any visible window on the screen.</p>
-<a href="https://github.com/ElektroStudios/Mouse-Point-Viewer"><img src="https://img.shields.io/github/stars/ElektroStudios/Mouse-Point-Viewer?style=flat-square&amp;color=4169a8" alt="Stars"></a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/PS3-Quick-Disc-Decryptor">PS3 Quick Disc Decryptor</a></h3>
-<p>A graphical Windows utility for decrypting Redump PlayStation 3 disc images using PS3Dec.</p>
-<a href="https://github.com/ElektroStudios/PS3-Quick-Disc-Decryptor"><img src="https://img.shields.io/github/stars/ElektroStudios/PS3-Quick-Disc-Decryptor?style=flat-square&amp;color=4169a8" alt="Stars"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/Regex-File-Cleaner">Regex File Cleaner</a></h3>
-<p>A Windows desktop application for finding and managing files and directories using regular expressions.</p>
-<a href="https://github.com/ElektroStudios/Regex-File-Cleaner"><img src="https://img.shields.io/github/stars/ElektroStudios/Regex-File-Cleaner?style=flat-square&amp;color=4169a8" alt="Stars"></a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/Reverse-Image-Matcher">Reverse Image Matcher</a></h3>
-<p>Finds original images in local collections using neural visual similarity matching.</p>
-<a href="https://github.com/ElektroStudios/Reverse-Image-Matcher"><img src="https://img.shields.io/github/stars/ElektroStudios/Reverse-Image-Matcher?style=flat-square&amp;color=4169a8" alt="Stars"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/Telegram-Desktop-File-Downloader">Telegram Desktop File Downloader</a></h3>
-<p>Batch-downloads files from Telegram Desktop chats using user interface automation.</p>
-<a href="https://github.com/ElektroStudios/Telegram-Desktop-File-Downloader"><img src="https://img.shields.io/github/stars/ElektroStudios/Telegram-Desktop-File-Downloader?style=flat-square&amp;color=4169a8" alt="Stars"></a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/Web-Chatbot-Image-Processor-WCIP">Web Chatbot Image Processor (WCIP)</a></h3>
-<p>Automates batch image processing through the ChatGPT, Gemini, Grok and Meta AI web interfaces.</p>
-<a href="https://github.com/ElektroStudios/Web-Chatbot-Image-Processor-WCIP"><img src="https://img.shields.io/github/stars/ElektroStudios/Web-Chatbot-Image-Processor-WCIP?style=flat-square&amp;color=4169a8" alt="Stars"></a>
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-[**And more! Browse all repositories →**](https://github.com/ElektroStudios?tab=repositories)
-
-</div>
-
-### Libraries & developer tools
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/DevCase.github.io">DevCase Class Library</a></h3>
-<p>A general-purpose .NET class library for rapid application development, providing reusable components and utilities for C# and VB.NET developers.</p>
-<p><a href="https://elektrostudios.github.io/DevCase.github.io/">API documentation</a> · <a href="https://github.com/ElektroStudios/DevCase.github.io">Project</a></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/DevCase-VB.NET-Code-Analysis">DevCase VB.NET Code Analysis</a></h3>
+<h3><a href="https://github.com/ElektroStudios/DevCase-VB.NET-Code-Analysis">🔬 DevCase VB.NET Code Analysis</a></h3>
 <p>Roslyn analyzers and code fixes for Visual Basic .NET, distributed as a Visual Studio extension.</p>
 <p><a href="https://marketplace.visualstudio.com/items?itemName=elektroHacker.devcase-vbnet-code-analysis">Visual Studio Marketplace</a> · <a href="https://github.com/ElektroStudios/DevCase-VB.NET-Code-Analysis">Repository</a></p>
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/CS-VB-Line-Endings-Normalizer">CS-VB Line Endings Normalizer</a></h3>
-<p>A .NET command-line tool distributed via NuGet that normalizes CRLF, LF and CR line endings in C# and VB.NET source files.</p>
-<a href="https://github.com/ElektroStudios/CS-VB-Line-Endings-Normalizer"><img src="https://img.shields.io/github/stars/ElektroStudios/CS-VB-Line-Endings-Normalizer?style=flat-square&amp;color=4169a8" alt="Stars"></a> &nbsp; <a href="https://www.nuget.org/packages/CS-VB_Line_Endings_Normalizer">NuGet</a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/CS-VB-Public-Members-Summary-Generator">CS-VB Public Members Summary Generator</a></h3>
-<p>A .NET command-line tool distributed via NuGet that generates and embeds public API summaries in C# and VB.NET source files.</p>
-<a href="https://github.com/ElektroStudios/CS-VB-Public-Members-Summary-Generator"><img src="https://img.shields.io/github/stars/ElektroStudios/CS-VB-Public-Members-Summary-Generator?style=flat-square&amp;color=4169a8" alt="Stars"></a> &nbsp; <a href="https://www.nuget.org/packages/CS-VB_Public_Members_Summary_Generator">NuGet</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/Ollamantis-SDK-for-Ollama">Ollamantis SDK</a></h3>
-<p>A .NET SDK for interacting with large language models through the Ollama REST API.</p>
-<a href="https://github.com/ElektroStudios/Ollamantis-SDK-for-Ollama"><img src="https://img.shields.io/github/stars/ElektroStudios/Ollamantis-SDK-for-Ollama?style=flat-square&amp;color=4169a8" alt="Stars"></a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/RARLab-RAR-Wrapper-Library-for-NET">RARLab RAR Wrapper Library for .NET</a></h3>
-<p>A .NET wrapper for RARLab’s command-line tool (rar.exe) to create, extract, list, test and manage RAR archives programmatically.</p>
-<a href="https://github.com/ElektroStudios/RARLab-RAR-Wrapper-Library-for-NET"><img src="https://img.shields.io/github/stars/ElektroStudios/RARLab-RAR-Wrapper-Library-for-NET?style=flat-square&amp;color=4169a8" alt="Stars"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/Hardware-Stress-API-for-.NET-developers">Hardware Stress API for .NET</a></h3>
-<p>A VB.NET class library for stress testing CPU, RAM and disk resources.</p>
-<a href="https://github.com/ElektroStudios/Hardware-Stress-API-for-.NET-developers"><img src="https://img.shields.io/github/stars/ElektroStudios/Hardware-Stress-API-for-.NET-developers?style=flat-square&amp;color=4169a8" alt="Stars"></a> &nbsp; <img src="https://img.shields.io/badge/Status-Archived-6e7781?style=flat-square" alt="Archived">
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/S.M.A.R.T.-API-for-.NET-developers-SMART-drive-info">S.M.A.R.T. API for .NET</a></h3>
-<p>A VB.NET class library for retrieving drive health and S.M.A.R.T. diagnostic data through WMI.</p>
-<a href="https://github.com/ElektroStudios/S.M.A.R.T.-API-for-.NET-developers-SMART-drive-info"><img src="https://img.shields.io/github/stars/ElektroStudios/S.M.A.R.T.-API-for-.NET-developers-SMART-drive-info?style=flat-square&amp;color=4169a8" alt="Stars"></a>
-</td>
-</tr>
 </table>
+
+## 🖥️ Desktop applications
+
+### 🎵 Media & image tools
+
+| Project | What it does | Stars |
+| :--- | :--- | :---: |
+| [**Audio Similarity Grouper**](https://github.com/ElektroStudios/Audio-Similarity-Grouper) | Organizes audio collections by acoustic similarity using a neural network, not metadata tags. | [![Stars](https://img.shields.io/github/stars/ElektroStudios/Audio-Similarity-Grouper?style=flat-square&color=4169a8&label=%E2%98%85)](https://github.com/ElektroStudios/Audio-Similarity-Grouper/stargazers) |
+| [**Fast Image Viewer**](https://github.com/ElektroStudios/Fast-Image-Viewer) | Minimalist VB.NET image viewer with background caching for responsive navigation. | [![Stars](https://img.shields.io/github/stars/ElektroStudios/Fast-Image-Viewer?style=flat-square&color=4169a8&label=%E2%98%85)](https://github.com/ElektroStudios/Fast-Image-Viewer/stargazers) |
+| [**Image Aspect Ratio Grouper**](https://github.com/ElektroStudios/Image-Aspect-Ratio-Grouper) | Groups images by target aspect ratio and optimal crop height, ready for batch cropping. | [![Stars](https://img.shields.io/github/stars/ElektroStudios/Image-Aspect-Ratio-Grouper?style=flat-square&color=4169a8&label=%E2%98%85)](https://github.com/ElektroStudios/Image-Aspect-Ratio-Grouper/stargazers) |
+| [**Image Lightness Grouper**](https://github.com/ElektroStudios/Image-Lightness-Grouper) | Groups images into configurable lightness ranges using the perceptual CIE L* color space. | [![Stars](https://img.shields.io/github/stars/ElektroStudios/Image-Lightness-Grouper?style=flat-square&color=4169a8&label=%E2%98%85)](https://github.com/ElektroStudios/Image-Lightness-Grouper/stargazers) |
+| [**Reverse Image Matcher**](https://github.com/ElektroStudios/Reverse-Image-Matcher) | Finds original images in local collections using neural visual similarity. | [![Stars](https://img.shields.io/github/stars/ElektroStudios/Reverse-Image-Matcher?style=flat-square&color=4169a8&label=%E2%98%85)](https://github.com/ElektroStudios/Reverse-Image-Matcher/stargazers) |
+
+### 🧰 Windows utilities
+
+| Project | What it does | Stars |
+| :--- | :--- | :---: |
+| [**Easy Link File Viewer**](https://github.com/ElektroStudios/Easy-Link-File-Viewer) | Inspect, edit and create shortcut files (.lnk). | [![Stars](https://img.shields.io/github/stars/ElektroStudios/Easy-Link-File-Viewer?style=flat-square&color=4169a8&label=%E2%98%85)](https://github.com/ElektroStudios/Easy-Link-File-Viewer/stargazers) |
+| [**File2Startup**](https://github.com/ElektroStudios/File2Startup) | Easily add executable files to run at system startup. | [![Stars](https://img.shields.io/github/stars/ElektroStudios/File2Startup?style=flat-square&color=4169a8&label=%E2%98%85)](https://github.com/ElektroStudios/File2Startup/stargazers) |
+| [**HostsMan HOSTS Client**](https://github.com/ElektroStudios/HostsMan-HOSTS-client-for-Windows) | Manage the system HOSTS file from a friendly desktop UI. | [![Stars](https://img.shields.io/github/stars/ElektroStudios/HostsMan-HOSTS-client-for-Windows?style=flat-square&color=4169a8&label=%E2%98%85)](https://github.com/ElektroStudios/HostsMan-HOSTS-client-for-Windows/stargazers) |
+| [**Mouse Point Viewer**](https://github.com/ElektroStudios/Mouse-Point-Viewer) | Shows mouse coordinates relative to any visible window on screen. | [![Stars](https://img.shields.io/github/stars/ElektroStudios/Mouse-Point-Viewer?style=flat-square&color=4169a8&label=%E2%98%85)](https://github.com/ElektroStudios/Mouse-Point-Viewer/stargazers) |
+| [**Regex File Cleaner**](https://github.com/ElektroStudios/Regex-File-Cleaner) | Find and manage files and directories using regular expressions. | [![Stars](https://img.shields.io/github/stars/ElektroStudios/Regex-File-Cleaner?style=flat-square&color=4169a8&label=%E2%98%85)](https://github.com/ElektroStudios/Regex-File-Cleaner/stargazers) |
+| [**Dummy Drive Mirror Maker**](https://github.com/ElektroStudios/Dummy-Drive-Mirror-Maker) | Replicates directory structures and filenames using zero-byte dummy files. | [![Stars](https://img.shields.io/github/stars/ElektroStudios/Dummy-Drive-Mirror-Maker?style=flat-square&color=4169a8&label=%E2%98%85)](https://github.com/ElektroStudios/Dummy-Drive-Mirror-Maker/stargazers) |
+| [**PS3 Quick Disc Decryptor**](https://github.com/ElektroStudios/PS3-Quick-Disc-Decryptor) | Graphical utility for decrypting Redump PlayStation 3 disc images with PS3Dec. | [![Stars](https://img.shields.io/github/stars/ElektroStudios/PS3-Quick-Disc-Decryptor?style=flat-square&color=4169a8&label=%E2%98%85)](https://github.com/ElektroStudios/PS3-Quick-Disc-Decryptor/stargazers) |
+
+### 🤖 Automation
+
+| Project | What it does | Stars |
+| :--- | :--- | :---: |
+| [**Telegram Desktop File Downloader**](https://github.com/ElektroStudios/Telegram-Desktop-File-Downloader) | Batch-downloads files from Telegram Desktop chats via UI automation. | [![Stars](https://img.shields.io/github/stars/ElektroStudios/Telegram-Desktop-File-Downloader?style=flat-square&color=4169a8&label=%E2%98%85)](https://github.com/ElektroStudios/Telegram-Desktop-File-Downloader/stargazers) |
+| [**Web Chatbot Image Processor (WCIP)**](https://github.com/ElektroStudios/Web-Chatbot-Image-Processor-WCIP) | Automates batch image processing through the ChatGPT, Gemini, Grok and Meta AI web interfaces. | [![Stars](https://img.shields.io/github/stars/ElektroStudios/Web-Chatbot-Image-Processor-WCIP?style=flat-square&color=4169a8&label=%E2%98%85)](https://github.com/ElektroStudios/Web-Chatbot-Image-Processor-WCIP/stargazers) |
 
 <div align="center">
 
-[**And more! Browse all repositories →**](https://github.com/ElektroStudios?tab=repositories)
+[**…and many more → Browse all repositories**](https://github.com/ElektroStudios?tab=repositories)
 
 </div>
 
-## GitHub statistics
+## 🧱 Libraries & developer tools
+
+| Project | What it does | Get it |
+| :--- | :--- | :---: |
+| [**CS-VB Line Endings Normalizer**](https://github.com/ElektroStudios/CS-VB-Line-Endings-Normalizer) | .NET CLI tool that normalizes CRLF, LF and CR line endings in C# and VB.NET source files. | [![NuGet](https://img.shields.io/badge/NuGet-004880?style=flat-square&logo=nuget&logoColor=white)](https://www.nuget.org/packages/CS-VB_Line_Endings_Normalizer) |
+| [**CS-VB Public Members Summary Generator**](https://github.com/ElektroStudios/CS-VB-Public-Members-Summary-Generator) | .NET CLI tool that generates and embeds public API summaries in C# and VB.NET source files. | [![NuGet](https://img.shields.io/badge/NuGet-004880?style=flat-square&logo=nuget&logoColor=white)](https://www.nuget.org/packages/CS-VB_Public_Members_Summary_Generator) |
+| [**Ollamantis SDK**](https://github.com/ElektroStudios/Ollamantis-SDK-for-Ollama) | .NET SDK for talking to large language models through the Ollama REST API. | [![Stars](https://img.shields.io/github/stars/ElektroStudios/Ollamantis-SDK-for-Ollama?style=flat-square&color=4169a8&label=%E2%98%85)](https://github.com/ElektroStudios/Ollamantis-SDK-for-Ollama/stargazers) |
+| [**RARLab RAR Wrapper for .NET**](https://github.com/ElektroStudios/RARLab-RAR-Wrapper-Library-for-NET) | Wrapper for RARLab's `rar.exe` to create, extract, list, test and manage RAR archives from code. | [![Stars](https://img.shields.io/github/stars/ElektroStudios/RARLab-RAR-Wrapper-Library-for-NET?style=flat-square&color=4169a8&label=%E2%98%85)](https://github.com/ElektroStudios/RARLab-RAR-Wrapper-Library-for-NET/stargazers) |
+| [**S.M.A.R.T. API for .NET**](https://github.com/ElektroStudios/S.M.A.R.T.-API-for-.NET-developers-SMART-drive-info) | VB.NET library that retrieves drive health and S.M.A.R.T. diagnostics through WMI. | [![Stars](https://img.shields.io/github/stars/ElektroStudios/S.M.A.R.T.-API-for-.NET-developers-SMART-drive-info?style=flat-square&color=4169a8&label=%E2%98%85)](https://github.com/ElektroStudios/S.M.A.R.T.-API-for-.NET-developers-SMART-drive-info/stargazers) |
+
+<sub>📦 Archived: [Hardware Stress API for .NET](https://github.com/ElektroStudios/Hardware-Stress-API-for-.NET-developers) — a VB.NET library for stress testing CPU, RAM and disk resources.</sub>
+
+## 🛠️ Tech stack
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Visual%20Basic%20.NET-512BD4?style=for-the-badge&logo=visualbasic&logoColor=white" alt="Visual Basic .NET">
+<img src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=dotnet&logoColor=white" alt="C sharp">
+<img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET">
+<img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge" alt="Windows">
+<img src="https://img.shields.io/badge/PowerShell-2671BE?style=for-the-badge" alt="PowerShell">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+<br><br>
+<img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github,githubactions&theme=dark" alt="Visual Studio, Visual Studio Code, Git, GitHub, GitHub Actions">
+
+</div>
+
+<div align="center">
+
+<table align="center">
+<thead>
+<tr><th align="left">Area</th><th align="left">Technologies</th></tr>
+</thead>
+<tbody>
+<tr><td><b>Languages</b></td><td>Visual Basic .NET, C#, PowerShell, Python</td></tr>
+<tr><td><b>Frameworks</b></td><td>.NET Framework 4.8 / 4.8.1, modern .NET, .NET 10</td></tr>
+<tr><td><b>Desktop development</b></td><td>Windows Forms, WPF, Win32 API, COM interop</td></tr>
+<tr><td><b>Developer tooling</b></td><td>Visual Studio, Roslyn, Git, GitHub</td></tr>
+<tr><td><b>Testing &amp; code quality</b></td><td>xUnit, MSTest, GitHub Actions, AppVeyor, SonarQube Cloud</td></tr>
+</tbody>
+</table>
+
+</div>
+
+## 📊 GitHub statistics
 
 <div align="center">
 
@@ -222,48 +156,32 @@ My approach to software development emphasizes deterministic behavior, defensive
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ElektroStudios&amp;theme=github" alt="Top languages by repository">
 </picture>
 
-</div>
-
-<!-- PROFILE-STATS:START -->
-<!-- Optional GitHub Actions workflow inserts repository and language statistics here. -->
-<!-- PROFILE-STATS:END -->
-
-<p align="center"><sub>Language statistics reflect repository composition, not programming proficiency.</sub></p>
-
-<div align="center">
+<sub>Language statistics reflect repository composition, not programming proficiency.</sub>
 
 [**Repositories**](https://github.com/ElektroStudios?tab=repositories) · [**Contribution activity**](https://github.com/ElektroStudios#js-contribution-activity) · [**Pull requests**](https://github.com/pulls?q=is%3Apr+author%3AElektroStudios) · [**Issues**](https://github.com/issues?q=is%3Aissue+author%3AElektroStudios)
 
 </div>
 
-## Support my work
+## 💜 Support my work
 
-If you find any of my projects useful, consider starring the repository, reporting bugs, suggesting improvements or supporting their development through one of the platforms below.
+If something here saved you time, a ⭐ on the repo, a bug report or a suggestion already helps a lot. And if you'd like to support development directly:
 
 <div align="center">
 
-<a href="https://github.com/sponsors/ElektroStudios"><img src="https://img.shields.io/badge/Sponsor%20ElektroStudios-EA4AAA?style=for-the-badge&amp;logo=githubsponsors&amp;logoColor=white" alt="Sponsor ElektroStudios"></a>
+<a href="https://github.com/sponsors/ElektroStudios/"><img src="https://img.shields.io/badge/GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors"></a>
+<a href="https://ko-fi.com/elektrostudios"><img src="https://img.shields.io/badge/Ko--fi-29ABE2?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"></a>
+<a href="https://www.patreon.com/c/elektrostudios/membership"><img src="https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon"></a>
+<a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=E4RQEV6YF5NZY"><img src="https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="PayPal"></a>
+<a href="https://codecanyon.net/item/elektrokit-class-library-for-net/19260282"><img src="https://img.shields.io/badge/CodeCanyon-81B441?style=for-the-badge&logo=envato&logoColor=white" alt="Envato CodeCanyon"></a>
 
-</div>
-
-| Platform | How to Support |
-| :---: | :--- |
-| <a href="https://github.com/sponsors/ElektroStudios/"><img src="https://img.shields.io/badge/GitHub-EA4AAA?style=for-the-badge&amp;logo=github&amp;logoColor=white" width="120" height="38" alt="GitHub Sponsors"></a> | **[Become my sponsor on GitHub](https://github.com/sponsors/ElektroStudios/)**<br>Contribute any amount you prefer and unlock rewards! |
-| <a href="https://ko-fi.com/elektrostudios"><img src="https://img.shields.io/badge/Ko--fi-29ABE2?style=for-the-badge&amp;logo=ko-fi&amp;logoColor=white" width="120" height="38" alt="Ko-fi"></a> | **[Support me on Ko-fi](https://ko-fi.com/elektrostudios)**<br>Buy me a coffee! |
-| <a href="https://www.patreon.com/elektrostudios"><img src="https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" width="120" height="38" alt="Patreon"></a> | **[Become a Patron on Patreon](https://www.patreon.com/c/elektrostudios/membership)**<br>Support my open-source work regularly! |
-| <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=E4RQEV6YF5NZY"><img src="https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&amp;logo=paypal&amp;logoColor=white" width="120" height="38" alt="PayPal"></a> | **[Make a PayPal Donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=E4RQEV6YF5NZY)**<br>Donate any amount you like via PayPal! |
-| <a href="https://codecanyon.net/item/elektrokit-class-library-for-net/19260282"><img src="https://img.shields.io/badge/Envato-81B441?style=for-the-badge&amp;logo=envato&amp;logoColor=white" width="120" height="38" alt="Envato CodeCanyon"></a> | **[Purchase my software at Envato's CodeCanyon](https://codecanyon.net/item/elektrokit-class-library-for-net/19260282)**<br>Discover my desktop tools and **DevCase Class Library for .NET**, an extensive API suite. |
+<sub>Looking for a ready-made toolkit? **DevCase Class Library for .NET** is also available at <a href="https://codecanyon.net/item/elektrokit-class-library-for-net/19260282">Envato CodeCanyon</a>.</sub>
 
 <br>
-<div align="center">
-  <b>Your support means the world to me! Thank you for considering it! 🤗💗</b>
+
+**Your support means the world to me. Thank you! 🤗💗**
+
 </div>
 
-## Credits
+## 🙏 Credits
 
-Thanks to the authors and contributors of the open-source projects that provide the visual elements and statistics for this profile:
-
-- [Capsule Render](https://github.com/kyechan99/capsule-render) by kyechan99 — profile header.
-- [Shields.io](https://shields.io/) — badges.
-- [Skill Icons](https://github.com/tandpfun/skill-icons) by tandpfun — technology icons.
-- [GitHub Profile Summary Cards](https://github.com/vn7n24fzkq/github-profile-summary-cards) by vn7n24fzkq — profile statistics and contribution history.
+Thanks to the authors of the open-source projects behind the visuals of this profile: [Capsule Render](https://github.com/kyechan99/capsule-render) by kyechan99 (header), [Shields.io](https://shields.io/) (badges), [Skill Icons](https://github.com/tandpfun/skill-icons) by tandpfun (technology icons) and [GitHub Profile Summary Cards](https://github.com/vn7n24fzkq/github-profile-summary-cards) by vn7n24fzkq (profile statistics and contribution history).
