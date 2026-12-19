@@ -80,7 +80,7 @@ I build desktop applications, reusable class libraries, Visual Studio extensions
 
 ### 🤖 Automation
 
-| Project | What it does | Stars |
+| Project&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | What it does | Stars |
 | :--- | :--- | :---: |
 | [**Telegram Desktop File Downloader**](https://github.com/ElektroStudios/Telegram-Desktop-File-Downloader) | Batch-downloads files from Telegram Desktop chats via UI automation. | [![Stars](https://img.shields.io/github/stars/ElektroStudios/Telegram-Desktop-File-Downloader?style=flat-square&color=4169a8&label=%E2%98%85)](https://github.com/ElektroStudios/Telegram-Desktop-File-Downloader/stargazers) |
 | [**Web Chatbot Image Processor (WCIP)**](https://github.com/ElektroStudios/Web-Chatbot-Image-Processor-WCIP) | Automates batch image processing through the ChatGPT, Gemini, Grok and Meta AI web interfaces. | [![Stars](https://img.shields.io/github/stars/ElektroStudios/Web-Chatbot-Image-Processor-WCIP?style=flat-square&color=4169a8&label=%E2%98%85)](https://github.com/ElektroStudios/Web-Chatbot-Image-Processor-WCIP/stargazers) |
