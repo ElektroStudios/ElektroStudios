@@ -47,6 +47,101 @@ My approach to software development emphasizes deterministic behavior, defensive
 
 ## Featured projects
 
+### Desktop applications
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ElektroStudios/Audio-Similarity-Grouper">Audio Similarity Grouper</a></h3>
+<p>Organizes audio collections by acoustic similarity using a neural network, rather than relying on metadata tags.</p>
+<a href="https://github.com/ElektroStudios/Audio-Similarity-Grouper"><img src="https://img.shields.io/github/stars/ElektroStudios/Audio-Similarity-Grouper?style=flat-square&amp;color=4169a8" alt="Stars"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ElektroStudios/Dummy-Drive-Mirror-Maker">Dummy Drive Mirror Maker</a></h3>
+<p>Replicates directory structures and filenames using zero-byte dummy files.</p>
+<a href="https://github.com/ElektroStudios/Dummy-Drive-Mirror-Maker"><img src="https://img.shields.io/github/stars/ElektroStudios/Dummy-Drive-Mirror-Maker?style=flat-square&amp;color=4169a8" alt="Stars"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ElektroStudios/Easy-Link-File-Viewer">Easy Link File Viewer</a></h3>
+<p>A Windows application for inspecting, editing and creating shortcut files (.lnk).</p>
+<a href="https://github.com/ElektroStudios/Easy-Link-File-Viewer"><img src="https://img.shields.io/github/stars/ElektroStudios/Easy-Link-File-Viewer?style=flat-square&amp;color=4169a8" alt="Stars"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ElektroStudios/Fast-Image-Viewer">Fast Image Viewer</a></h3>
+<p>A minimalist image viewer written in VB.NET, with background caching for responsive image navigation.</p>
+<a href="https://github.com/ElektroStudios/Fast-Image-Viewer"><img src="https://img.shields.io/github/stars/ElektroStudios/Fast-Image-Viewer?style=flat-square&amp;color=4169a8" alt="Stars"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ElektroStudios/File2Startup">File2Startup</a></h3>
+<p>A Windows desktop application for easily adding executable files to run at system startup.</p>
+<a href="https://github.com/ElektroStudios/File2Startup"><img src="https://img.shields.io/github/stars/ElektroStudios/File2Startup?style=flat-square&amp;color=4169a8" alt="Stars"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ElektroStudios/HostsMan-HOSTS-client-for-Windows">HostsMan HOSTS Client</a></h3>
+<p>A Windows desktop application for managing the system HOSTS file.</p>
+<a href="https://github.com/ElektroStudios/HostsMan-HOSTS-client-for-Windows"><img src="https://img.shields.io/github/stars/ElektroStudios/HostsMan-HOSTS-client-for-Windows?style=flat-square&amp;color=4169a8" alt="Stars"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ElektroStudios/Image-Aspect-Ratio-Grouper">Image Aspect Ratio Grouper</a></h3>
+<p>Groups images by target aspect ratio and optimal crop height, preparing image collections for batch cropping.</p>
+<a href="https://github.com/ElektroStudios/Image-Aspect-Ratio-Grouper"><img src="https://img.shields.io/github/stars/ElektroStudios/Image-Aspect-Ratio-Grouper?style=flat-square&amp;color=4169a8" alt="Stars"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ElektroStudios/Image-Lightness-Grouper">Image Lightness Grouper</a></h3>
+<p>Groups images into configurable lightness ranges using the perceptually accurate CIE L* color space.</p>
+<a href="https://github.com/ElektroStudios/Image-Lightness-Grouper"><img src="https://img.shields.io/github/stars/ElektroStudios/Image-Lightness-Grouper?style=flat-square&amp;color=4169a8" alt="Stars"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ElektroStudios/Mouse-Point-Viewer">Mouse Point Viewer</a></h3>
+<p>Displays mouse coordinates relative to any visible window on the screen.</p>
+<a href="https://github.com/ElektroStudios/Mouse-Point-Viewer"><img src="https://img.shields.io/github/stars/ElektroStudios/Mouse-Point-Viewer?style=flat-square&amp;color=4169a8" alt="Stars"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ElektroStudios/PS3-Quick-Disc-Decryptor">PS3 Quick Disc Decryptor</a></h3>
+<p>A graphical Windows utility for decrypting Redump PlayStation 3 disc images using PS3Dec.</p>
+<a href="https://github.com/ElektroStudios/PS3-Quick-Disc-Decryptor"><img src="https://img.shields.io/github/stars/ElektroStudios/PS3-Quick-Disc-Decryptor?style=flat-square&amp;color=4169a8" alt="Stars"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ElektroStudios/Regex-File-Cleaner">Regex File Cleaner</a></h3>
+<p>A Windows desktop application for finding and managing files and directories using regular expressions.</p>
+<a href="https://github.com/ElektroStudios/Regex-File-Cleaner"><img src="https://img.shields.io/github/stars/ElektroStudios/Regex-File-Cleaner?style=flat-square&amp;color=4169a8" alt="Stars"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ElektroStudios/Reverse-Image-Matcher">Reverse Image Matcher</a></h3>
+<p>Finds original images in local collections using neural visual similarity matching.</p>
+<a href="https://github.com/ElektroStudios/Reverse-Image-Matcher"><img src="https://img.shields.io/github/stars/ElektroStudios/Reverse-Image-Matcher?style=flat-square&amp;color=4169a8" alt="Stars"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ElektroStudios/Telegram-Desktop-File-Downloader">Telegram Desktop File Downloader</a></h3>
+<p>Batch-downloads files from Telegram Desktop chats using user interface automation.</p>
+<a href="https://github.com/ElektroStudios/Telegram-Desktop-File-Downloader"><img src="https://img.shields.io/github/stars/ElektroStudios/Telegram-Desktop-File-Downloader?style=flat-square&amp;color=4169a8" alt="Stars"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ElektroStudios/Web-Chatbot-Image-Processor-WCIP">Web Chatbot Image Processor (WCIP)</a></h3>
+<p>Automates batch image processing through the ChatGPT, Gemini, Grok and Meta AI web interfaces.</p>
+<a href="https://github.com/ElektroStudios/Web-Chatbot-Image-Processor-WCIP"><img src="https://img.shields.io/github/stars/ElektroStudios/Web-Chatbot-Image-Processor-WCIP?style=flat-square&amp;color=4169a8" alt="Stars"></a>
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+[**And more! Browse all repositories →**](https://github.com/ElektroStudios?tab=repositories)
+
+</div>
+
 ### Libraries & developer tools
 
 <table>
@@ -64,6 +159,18 @@ My approach to software development emphasizes deterministic behavior, defensive
 </tr>
 <tr>
 <td width="50%" valign="top">
+<h3><a href="https://github.com/ElektroStudios/CS-VB-Line-Endings-Normalizer">CS-VB Line Endings Normalizer</a></h3>
+<p>A .NET command-line tool distributed via NuGet that normalizes CRLF, LF and CR line endings in C# and VB.NET source files.</p>
+<a href="https://github.com/ElektroStudios/CS-VB-Line-Endings-Normalizer"><img src="https://img.shields.io/github/stars/ElektroStudios/CS-VB-Line-Endings-Normalizer?style=flat-square&amp;color=4169a8" alt="Stars"></a> &nbsp; <a href="https://www.nuget.org/packages/CS-VB_Line_Endings_Normalizer">NuGet</a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ElektroStudios/CS-VB-Public-Members-Summary-Generator">CS-VB Public Members Summary Generator</a></h3>
+<p>A .NET command-line tool distributed via NuGet that generates and embeds public API summaries in C# and VB.NET source files.</p>
+<a href="https://github.com/ElektroStudios/CS-VB-Public-Members-Summary-Generator"><img src="https://img.shields.io/github/stars/ElektroStudios/CS-VB-Public-Members-Summary-Generator?style=flat-square&amp;color=4169a8" alt="Stars"></a> &nbsp; <a href="https://www.nuget.org/packages/CS-VB_Public_Members_Summary_Generator">NuGet</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <h3><a href="https://github.com/ElektroStudios/Ollamantis-SDK-for-Ollama">Ollamantis SDK</a></h3>
 <p>A .NET SDK for interacting with large language models through the Ollama REST API.</p>
 <a href="https://github.com/ElektroStudios/Ollamantis-SDK-for-Ollama"><img src="https://img.shields.io/github/stars/ElektroStudios/Ollamantis-SDK-for-Ollama?style=flat-square&amp;color=4169a8" alt="Stars"></a>
@@ -76,97 +183,14 @@ My approach to software development emphasizes deterministic behavior, defensive
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/CS-VB-Public-Members-Summary-Generator">CS-VB Public Members Summary Generator</a></h3>
-<p>A .NET command-line tool distributed via NuGet that generates and embeds public API summaries in C# and VB.NET source files.</p>
-<a href="https://github.com/ElektroStudios/CS-VB-Public-Members-Summary-Generator"><img src="https://img.shields.io/github/stars/ElektroStudios/CS-VB-Public-Members-Summary-Generator?style=flat-square&amp;color=4169a8" alt="Stars"></a> &nbsp; <a href="https://www.nuget.org/packages/CS-VB_Public_Members_Summary_Generator">NuGet</a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/CS-VB-Line-Endings-Normalizer">CS-VB Line Endings Normalizer</a></h3>
-<p>A .NET command-line tool distributed via NuGet that normalizes CRLF, LF and CR line endings in C# and VB.NET source files.</p>
-<a href="https://github.com/ElektroStudios/CS-VB-Line-Endings-Normalizer"><img src="https://img.shields.io/github/stars/ElektroStudios/CS-VB-Line-Endings-Normalizer?style=flat-square&amp;color=4169a8" alt="Stars"></a> &nbsp; <a href="https://www.nuget.org/packages/CS-VB_Line_Endings_Normalizer">NuGet</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/S.M.A.R.T.-API-for-.NET-developers-SMART-drive-info">S.M.A.R.T. API for .NET</a></h3>
-<p>A VB.NET class library for retrieving drive health and S.M.A.R.T. diagnostic data through WMI.</p>
-<a href="https://github.com/ElektroStudios/S.M.A.R.T.-API-for-.NET-developers-SMART-drive-info"><img src="https://img.shields.io/github/stars/ElektroStudios/S.M.A.R.T.-API-for-.NET-developers-SMART-drive-info?style=flat-square&amp;color=4169a8" alt="Stars"></a>
-</td>
-<td width="50%" valign="top">
 <h3><a href="https://github.com/ElektroStudios/Hardware-Stress-API-for-.NET-developers">Hardware Stress API for .NET</a></h3>
 <p>A VB.NET class library for stress testing CPU, RAM and disk resources.</p>
 <a href="https://github.com/ElektroStudios/Hardware-Stress-API-for-.NET-developers"><img src="https://img.shields.io/github/stars/ElektroStudios/Hardware-Stress-API-for-.NET-developers?style=flat-square&amp;color=4169a8" alt="Stars"></a> &nbsp; <img src="https://img.shields.io/badge/Status-Archived-6e7781?style=flat-square" alt="Archived">
 </td>
-</tr>
-</table>
-
-<div align="center">
-
-[**And more! Browse all repositories →**](https://github.com/ElektroStudios?tab=repositories)
-
-</div>
-
-### Desktop applications
-
-<table>
-<tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/Audio-Similarity-Grouper">Audio Similarity Grouper</a></h3>
-<p>Organizes audio collections by acoustic similarity using a neural network, rather than relying on metadata tags.</p>
-<a href="https://github.com/ElektroStudios/Audio-Similarity-Grouper"><img src="https://img.shields.io/github/stars/ElektroStudios/Audio-Similarity-Grouper?style=flat-square&amp;color=4169a8" alt="Stars"></a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/Regex-File-Cleaner">Regex File Cleaner</a></h3>
-<p>A Windows desktop application for finding and managing files and directories using regular expressions.</p>
-<a href="https://github.com/ElektroStudios/Regex-File-Cleaner"><img src="https://img.shields.io/github/stars/ElektroStudios/Regex-File-Cleaner?style=flat-square&amp;color=4169a8" alt="Stars"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/Easy-Link-File-Viewer">Easy Link File Viewer</a></h3>
-<p>A Windows application for inspecting, editing and creating shortcut files (.lnk).</p>
-<a href="https://github.com/ElektroStudios/Easy-Link-File-Viewer"><img src="https://img.shields.io/github/stars/ElektroStudios/Easy-Link-File-Viewer?style=flat-square&amp;color=4169a8" alt="Stars"></a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/Fast-Image-Viewer">Fast Image Viewer</a></h3>
-<p>A minimalist image viewer written in VB.NET, with background caching for responsive image navigation.</p>
-<a href="https://github.com/ElektroStudios/Fast-Image-Viewer"><img src="https://img.shields.io/github/stars/ElektroStudios/Fast-Image-Viewer?style=flat-square&amp;color=4169a8" alt="Stars"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/Mouse-Point-Viewer">Mouse Point Viewer</a></h3>
-<p>Displays mouse coordinates relative to any visible window on the screen.</p>
-<a href="https://github.com/ElektroStudios/Mouse-Point-Viewer"><img src="https://img.shields.io/github/stars/ElektroStudios/Mouse-Point-Viewer?style=flat-square&amp;color=4169a8" alt="Stars"></a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/PS3-Quick-Disc-Decryptor">PS3 Quick Disc Decryptor</a></h3>
-<p>A graphical Windows utility for decrypting Redump PlayStation 3 disc images using PS3Dec.</p>
-<a href="https://github.com/ElektroStudios/PS3-Quick-Disc-Decryptor"><img src="https://img.shields.io/github/stars/ElektroStudios/PS3-Quick-Disc-Decryptor?style=flat-square&amp;color=4169a8" alt="Stars"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/HostsMan-HOSTS-client-for-Windows">HostsMan HOSTS Client</a></h3>
-<p>A Windows desktop application for managing the system HOSTS file.</p>
-<a href="https://github.com/ElektroStudios/HostsMan-HOSTS-client-for-Windows"><img src="https://img.shields.io/github/stars/ElektroStudios/HostsMan-HOSTS-client-for-Windows?style=flat-square&amp;color=4169a8" alt="Stars"></a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/Dummy-Drive-Mirror-Maker">Dummy Drive Mirror Maker</a></h3>
-<p>Replicates directory structures and filenames using zero-byte dummy files.</p>
-<a href="https://github.com/ElektroStudios/Dummy-Drive-Mirror-Maker"><img src="https://img.shields.io/github/stars/ElektroStudios/Dummy-Drive-Mirror-Maker?style=flat-square&amp;color=4169a8" alt="Stars"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/Image-Aspect-Ratio-Grouper">Image Aspect Ratio Grouper</a></h3>
-<p>Groups images by target aspect ratio and optimal crop height, preparing image collections for batch cropping.</p>
-<a href="https://github.com/ElektroStudios/Image-Aspect-Ratio-Grouper"><img src="https://img.shields.io/github/stars/ElektroStudios/Image-Aspect-Ratio-Grouper?style=flat-square&amp;color=4169a8" alt="Stars"></a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ElektroStudios/Image-Lightness-Grouper">Image Lightness Grouper</a></h3>
-<p>Groups images into configurable lightness ranges using the perceptually accurate CIE L* color space.</p>
-<a href="https://github.com/ElektroStudios/Image-Lightness-Grouper"><img src="https://img.shields.io/github/stars/ElektroStudios/Image-Lightness-Grouper?style=flat-square&amp;color=4169a8" alt="Stars"></a>
+<h3><a href="https://github.com/ElektroStudios/S.M.A.R.T.-API-for-.NET-developers-SMART-drive-info">S.M.A.R.T. API for .NET</a></h3>
+<p>A VB.NET class library for retrieving drive health and S.M.A.R.T. diagnostic data through WMI.</p>
+<a href="https://github.com/ElektroStudios/S.M.A.R.T.-API-for-.NET-developers-SMART-drive-info"><img src="https://img.shields.io/github/stars/ElektroStudios/S.M.A.R.T.-API-for-.NET-developers-SMART-drive-info?style=flat-square&amp;color=4169a8" alt="Stars"></a>
 </td>
 </tr>
 </table>
